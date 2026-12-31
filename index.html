@@ -1,0 +1,1726 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Workout Station — Sewri, Mumbai | Strength &amp; Conditioning Gym</title>
+  <meta name="description" content="The Workout Station in Abhyudaya Nagar, Sewri, Mumbai (4.4★ Google Rating · 84+ Reviews). Book a free trial, explore interactive 360° workouts, and compare INR membership plans." />
+
+  <!-- Fonts (graceful system fallbacks defined in style.css) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Scroll Progress Indicator (GPU scaleX) -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress__bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- ================= HEADER & NAV ================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="Home">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="26" height="26" fill="none">
+            <rect x="2" y="10" width="4" height="12" rx="1.5" fill="currentColor" />
+            <rect x="7" y="7" width="3.5" height="18" rx="1.2" fill="currentColor" />
+            <rect x="10.5" y="14" width="11" height="4" rx="1" fill="#eab308" />
+            <rect x="21.5" y="7" width="3.5" height="18" rx="1.2" fill="currentColor" />
+            <rect x="26" y="10" width="4" height="12" rx="1.5" fill="currentColor" />
+          </svg>
+        </span>
+        <span class="brand__text">
+          <strong data-config="brandName">The Workout Station</strong>
+          <small data-config="brandTagline">FITNESS CENTER · SEWRI</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#programs">Programs</a>
+        <a href="#muscle-map">Workout Map</a>
+        <a href="#trainers">Coaches</a>
+        <a href="#plans">Plans</a>
+        <a href="#gallery">Facility</a>
+        <a href="#instagram">Instagram</a>
+        <a href="#reviews">Reviews</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#plans" class="btn btn--ghost btn--sm header-plans-btn">View Plans</a>
+        <button type="button" class="btn btn--primary btn--sm js-open-trial" data-context="Header CTA">
+          <span>Book Free Trial</span>
+        </button>
+        <button
+          type="button"
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Slide-In Navigation Drawer -->
+  <div class="mobile-nav-backdrop" id="mobileNavBackdrop" hidden></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Mobile navigation" aria-hidden="true">
+    <div class="mobile-drawer__head">
+      <span class="brand__text">
+        <strong data-config="brandName">The Workout Station</strong>
+        <small data-config="brandTagline">FITNESS CENTER · SEWRI</small>
+      </span>
+      <button type="button" class="icon-btn" id="navClose" aria-label="Close menu">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 6 6 18M6 6l12 12" stroke-linecap="round" />
+        </svg>
+      </button>
+    </div>
+    <nav class="mobile-drawer__links">
+      <a href="#programs" class="mobile-link"><span>01</span>Programs</a>
+      <a href="#muscle-map" class="mobile-link"><span>02</span>360° Muscle Map</a>
+      <a href="#trainers" class="mobile-link"><span>03</span>Trainers</a>
+      <a href="#plans" class="mobile-link"><span>04</span>Membership Plans</a>
+      <a href="#gallery" class="mobile-link"><span>05</span>Facility Tour</a>
+      <a href="#instagram" class="mobile-link"><span>06</span>Instagram</a>
+      <a href="#reviews" class="mobile-link"><span>07</span>Member Reviews</a>
+      <a href="#contact" class="mobile-link"><span>08</span>Location &amp; Free Trial</a>
+    </nav>
+    <div class="mobile-drawer__cta">
+      <button type="button" class="btn btn--primary btn--block js-open-trial" data-context="Mobile Menu">
+        Book Free Trial
+      </button>
+      <a href="https://wa.me/919004013123" class="btn btn--whatsapp btn--block js-wa-link" target="_blank" rel="noopener noreferrer">
+        WhatsApp Desk
+      </a>
+      <p class="mobile-drawer__meta" data-config="hoursShort">Mon–Sat: 6:00 AM – 10:30 PM</p>
+    </div>
+  </aside>
+
+  <main>
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero" id="hero">
+      <!-- Placeholder hero image: swap assets/hero-strength-cables.jpg anytime -->
+      <div class="hero__media" aria-hidden="true">
+        <img
+          src="assets/hero-strength-cables.jpg"
+          alt="Strength training cable stations and squat rack floor"
+          class="hero__bg-img"
+          id="heroBgImg"
+        />
+        <div class="hero__scrim"></div>
+        <div class="hero__grid-overlay"></div>
+      </div>
+
+      <div class="container hero__content">
+        <div class="hero__left">
+          <!-- Floating Google Rating Pill -->
+          <div class="hero-reveal hero-reveal--1">
+            <div class="rating-pill float-slow">
+              <span class="rating-pill__stars" aria-hidden="true">
+                <svg viewBox="0 0 20 20" width="14" height="14" fill="currentColor"><path d="M10 1.5l2.6 5.26 5.8.84-4.2 4.1.99 5.77L10 14.75l-5.19 2.72.99-5.77-4.2-4.1 5.8-.84L10 1.5z"/></svg>
+                <svg viewBox="0 0 20 20" width="14" height="14" fill="currentColor"><path d="M10 1.5l2.6 5.26 5.8.84-4.2 4.1.99 5.77L10 14.75l-5.19 2.72.99-5.77-4.2-4.1 5.8-.84L10 1.5z"/></svg>
+                <svg viewBox="0 0 20 20" width="14" height="14" fill="currentColor"><path d="M10 1.5l2.6 5.26 5.8.84-4.2 4.1.99 5.77L10 14.75l-5.19 2.72.99-5.77-4.2-4.1 5.8-.84L10 1.5z"/></svg>
+                <svg viewBox="0 0 20 20" width="14" height="14" fill="currentColor"><path d="M10 1.5l2.6 5.26 5.8.84-4.2 4.1.99 5.77L10 14.75l-5.19 2.72.99-5.77-4.2-4.1 5.8-.84L10 1.5z"/></svg>
+                <svg viewBox="0 0 20 20" width="14" height="14" fill="currentColor" opacity="0.45"><path d="M10 1.5l2.6 5.26 5.8.84-4.2 4.1.99 5.77L10 14.75l-5.19 2.72.99-5.77-4.2-4.1 5.8-.84L10 1.5z"/></svg>
+              </span>
+              <strong><span data-config="rating">4.4</span>★ Google Rating</strong>
+              <span class="rating-pill__sep">·</span>
+              <span><span data-config="reviewCount">84</span>+ Reviews</span>
+            </div>
+          </div>
+
+          <h1 class="hero__title">
+            <span class="hero-reveal hero-reveal--2"><span>TRAIN WITH</span></span>
+            <span class="hero-reveal hero-reveal--3"><span>MEASURABLE</span></span>
+            <span class="hero-reveal hero-reveal--4"><span class="text-accent">STRENGTH.</span></span>
+          </h1>
+
+          <p class="hero__subtitle hero-reveal hero-reveal--5">
+            <span>
+              Commercial plate-loaded machines, dedicated free-weight bays, conditioning rigs, and hands-on coaching built for consistent progress — right in <strong data-config="cityShort">Sewri, Mumbai</strong>.
+            </span>
+          </p>
+
+          <div class="hero__ctas hero-reveal hero-reveal--6">
+            <button
+              type="button"
+              class="btn btn--primary btn--lg btn--shimmer js-magnetic js-open-trial"
+              data-context="Hero Primary CTA"
+            >
+              <span>Book Free Trial</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <a href="#plans" class="btn btn--outline btn--lg">
+              <span>View Plans</span>
+            </a>
+          </div>
+
+          <div class="hero__trust hero-reveal hero-reveal--6">
+            <span>✓ No joining fee this month</span>
+            <span>✓ Free body assessment</span>
+            <span>✓ Flexible INR memberships</span>
+          </div>
+        </div>
+
+        <!-- Floating Stat Cards -->
+        <div class="hero__stats">
+          <div class="stat-card float-delayed-1 reveal-count">
+            <span class="stat-card__label">Google Rating</span>
+            <div class="stat-card__value">
+              <span class="counter" data-target="4.4" data-decimals="1">0.0</span><span class="stat-card__unit text-amber">★</span>
+            </div>
+            <span class="stat-card__sub">Verified member feedback</span>
+          </div>
+
+          <div class="stat-card float-delayed-2 reveal-count">
+            <span class="stat-card__label">Community Trust</span>
+            <div class="stat-card__value">
+              <span class="counter" data-target="84" data-decimals="0">0</span><span class="stat-card__unit text-accent">+</span>
+            </div>
+            <span class="stat-card__sub">Published gym reviews</span>
+          </div>
+
+          <div class="stat-card float-delayed-3 reveal-count">
+            <span class="stat-card__label">Workout Guide</span>
+            <div class="stat-card__value">
+              <span class="counter" data-target="11" data-decimals="0">0</span><span class="stat-card__unit"> Groups</span>
+            </div>
+            <span class="stat-card__sub">Interactive 360° muscle map</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#programs" class="scroll-cue" aria-label="Scroll to programs">
+        <span>Scroll</span>
+        <span class="scroll-cue__line"></span>
+      </a>
+    </section>
+
+    <!-- ================= MARQUEE TICKER ================= -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span>FREE TRIAL SESSION</span><i class="ticker__dot"></i>
+        <span>STRENGTH &amp; HYPERTROPHY</span><i class="ticker__dot"></i>
+        <span>360° MUSCLE GUIDE</span><i class="ticker__dot"></i>
+        <span>CARDIO &amp; HIIT ZONE</span><i class="ticker__dot"></i>
+        <span>CERTIFIED COACHES</span><i class="ticker__dot"></i>
+        <span>FLEXIBLE INR PLANS</span><i class="ticker__dot"></i>
+        <span>FREE TRIAL SESSION</span><i class="ticker__dot"></i>
+        <span>STRENGTH &amp; HYPERTROPHY</span><i class="ticker__dot"></i>
+        <span>360° MUSCLE GUIDE</span><i class="ticker__dot"></i>
+        <span>CARDIO &amp; HIIT ZONE</span><i class="ticker__dot"></i>
+        <span>CERTIFIED COACHES</span><i class="ticker__dot"></i>
+        <span>FLEXIBLE INR PLANS</span><i class="ticker__dot"></i>
+      </div>
+    </div>
+
+    <!-- ================= TRAINING PROGRAMS / GOALS ================= -->
+    <section class="section" id="programs">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Training Programs</span>
+            <h2 class="section-title">Built around your <span class="text-accent">goal.</span></h2>
+          </div>
+          <p class="section-desc">
+            Whether you are stepping onto the floor for the first time or chasing new personal records, pick a structured lane backed by coached programming.
+          </p>
+        </div>
+
+        <div class="programs-grid">
+          <article class="program-card reveal" style="--stagger: 0;">
+            <div class="program-card__media">
+              <img src="assets/smith-deadlift-platform.jpg" alt="Smith machine and wooden deadlift platform" loading="lazy" />
+              <span class="program-card__tag">01 · Strength</span>
+            </div>
+            <div class="program-card__body">
+              <h3>Strength &amp; Hypertrophy</h3>
+              <p>Progressive overload blocks on barbell platforms, Smith stations, and dual-pulley stacks for lean muscle and raw power.</p>
+              <button type="button" class="link-arrow js-open-trial" data-context="Strength & Hypertrophy">
+                Try this program
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="program-card reveal" style="--stagger: 1;">
+            <div class="program-card__media">
+              <img src="assets/cardio-treadmills-wide.jpg" alt="Row of treadmills and cardio machines" loading="lazy" />
+              <span class="program-card__tag">02 · Fat Loss</span>
+            </div>
+            <div class="program-card__body">
+              <h3>Fat Loss &amp; Metabolic HIIT</h3>
+              <p>High-output interval circuits pairing curved runners, treadmills, battle conditioning, and sustainable calorie targets.</p>
+              <button type="button" class="link-arrow js-open-trial" data-context="Fat Loss & Metabolic HIIT">
+                Try this program
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="program-card reveal" style="--stagger: 2;">
+            <div class="program-card__media">
+              <img src="assets/functional-cable-aisle.jpg" alt="Functional cable crossover station and strength floor" loading="lazy" />
+              <span class="program-card__tag">03 · Conditioning</span>
+            </div>
+            <div class="program-card__body">
+              <h3>Functional Conditioning</h3>
+              <p>Athletic movement patterns, unilateral stability, rotational core drills, and multi-angle cable work for everyday stamina.</p>
+              <button type="button" class="link-arrow js-open-trial" data-context="Functional Conditioning">
+                Try this program
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="program-card reveal" style="--stagger: 3;">
+            <div class="program-card__media">
+              <img src="assets/free-weights-zone.jpg" alt="Full dumbbell rack and adjustable benches" loading="lazy" />
+              <span class="program-card__tag">04 · 1-on-1</span>
+            </div>
+            <div class="program-card__body">
+              <h3>Personal Coaching</h3>
+              <p>Dedicated coach, form video feedback, weekly check-ins, and flexible macro guidance tailored to your schedule.</p>
+              <button type="button" class="link-arrow js-open-trial" data-context="Personal Coaching">
+                Try this program
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="program-card reveal" style="--stagger: 4;">
+            <div class="program-card__media">
+              <img src="assets/cardio-boxing-bag.jpg" alt="Heavy punching bag and conditioning bay" loading="lazy" />
+              <span class="program-card__tag">05 · Combat Cardio</span>
+            </div>
+            <div class="program-card__body">
+              <h3>Heavy Bag &amp; Endurance</h3>
+              <p>Stress-relieving heavy-bag rounds mixed with footwork, jump conditioning, and upper-body muscular endurance.</p>
+              <button type="button" class="link-arrow js-open-trial" data-context="Heavy Bag & Endurance">
+                Try this program
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="program-card reveal" style="--stagger: 5;">
+            <div class="program-card__media">
+              <img src="assets/strength-machines-floor.jpg" alt="Guided isolation machines for legs and upper body" loading="lazy" />
+              <span class="program-card__tag">06 · Foundation</span>
+            </div>
+            <div class="program-card__body">
+              <h3>Mobility &amp; Beginner Track</h3>
+              <p>Low-intimidation onboarding using guided isolation machines, joint prep routines, and safe tempo progressions.</p>
+              <button type="button" class="link-arrow js-open-trial" data-context="Mobility & Beginner Track">
+                Try this program
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 360° INTERACTIVE MUSCLE MAP ================= -->
+    <section class="section section--elevated" id="muscle-map">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Interactive 360° Explorer</span>
+            <h2 class="section-title">Tap a muscle. <span class="text-accent">Start training.</span></h2>
+          </div>
+          <p class="section-desc">
+            Flip between Front and Back views — or run a full 360° spin — then click any pulsing hotspot to open animated exercise guides and a built-in rest timer.
+          </p>
+        </div>
+
+        <div class="muscle-layout reveal">
+          <!-- Controls & Legend -->
+          <div class="muscle-sidebar">
+            <div class="view-switcher" role="tablist" aria-label="Body view">
+              <button type="button" class="view-btn is-active" id="btnFrontView" role="tab" aria-selected="true">
+                Front View
+              </button>
+              <button type="button" class="view-btn" id="btnBackView" role="tab" aria-selected="false">
+                Back View
+              </button>
+              <button type="button" class="view-btn view-btn--spin" id="btnSpin360" title="Trigger 360° spin">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 12a9 9 0 1 1-3-6.7L21 8" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M21 3v5h-5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                360° Spin
+              </button>
+            </div>
+
+            <div class="muscle-chip-group">
+              <span class="muscle-chip-label">Front Muscle Groups (6)</span>
+              <div class="muscle-chips">
+                <button type="button" class="muscle-chip" data-muscle="chest" data-side="front">Chest</button>
+                <button type="button" class="muscle-chip" data-muscle="shoulders" data-side="front">Shoulders</button>
+                <button type="button" class="muscle-chip" data-muscle="biceps" data-side="front">Biceps</button>
+                <button type="button" class="muscle-chip" data-muscle="abs" data-side="front">Abs &amp; Core</button>
+                <button type="button" class="muscle-chip" data-muscle="quads" data-side="front">Quads</button>
+                <button type="button" class="muscle-chip" data-muscle="calves" data-side="front">Calves</button>
+              </div>
+            </div>
+
+            <div class="muscle-chip-group">
+              <span class="muscle-chip-label">Back Muscle Groups (5)</span>
+              <div class="muscle-chips">
+                <button type="button" class="muscle-chip" data-muscle="traps" data-side="back">Upper Back &amp; Traps</button>
+                <button type="button" class="muscle-chip" data-muscle="lats" data-side="back">Lats</button>
+                <button type="button" class="muscle-chip" data-muscle="triceps" data-side="back">Triceps</button>
+                <button type="button" class="muscle-chip" data-muscle="lowerback" data-side="back">Lower Back</button>
+                <button type="button" class="muscle-chip" data-muscle="hamstrings" data-side="back">Glutes &amp; Hamstrings</button>
+              </div>
+            </div>
+
+            <div class="muscle-tip">
+              <span class="muscle-tip__dot"></span>
+              <p><strong>Pro tip:</strong> Hover any radar marker to preview target exercises, then click to open the animated workout drawer with a live rest timer.</p>
+            </div>
+          </div>
+
+          <!-- 3D Flipping Muscle Stage -->
+          <div class="muscle-stage-wrap">
+            <div class="muscle-stage" id="muscleStage">
+              <div class="muscle-flipper" id="muscleFlipper">
+                <!-- FRONT FACE -->
+                <div class="muscle-face muscle-face--front" aria-label="Anterior front muscle map">
+                  <span class="face-badge">ANTERIOR · FRONT</span>
+                  <div class="body-canvas">
+                    <svg class="body-svg" viewBox="0 0 320 560" role="img" aria-label="Front human anatomy silhouette">
+                      <defs>
+                        <linearGradient id="bodyGrad" x1="0" y1="0" x2="0" y2="1">
+                          <stop offset="0%" stop-color="#2c2d35" />
+                          <stop offset="50%" stop-color="#1e1f26" />
+                          <stop offset="100%" stop-color="#14151a" />
+                        </linearGradient>
+                        <linearGradient id="muscleGlow" x1="0" y1="0" x2="1" y2="1">
+                          <stop offset="0%" stop-color="#facc15" stop-opacity="0.78" />
+                          <stop offset="100%" stop-color="#b45309" stop-opacity="0.5" />
+                        </linearGradient>
+                      </defs>
+                      <!-- Pedestal ring -->
+                      <ellipse cx="160" cy="536" rx="92" ry="12" fill="none" stroke="rgba(234,179,8,0.38)" stroke-width="1.5" stroke-dasharray="6 5" />
+                      <!-- Head & Neck -->
+                      <ellipse cx="160" cy="54" rx="25" ry="31" fill="url(#bodyGrad)" stroke="rgba(255,255,255,0.16)" stroke-width="1.5" />
+                      <path d="M144 82 L144 106 L176 106 L176 82 Z" fill="url(#bodyGrad)" stroke="rgba(255,255,255,0.12)" stroke-width="1.2" />
+                      <!-- Torso Silhouette -->
+                      <path d="M144 104 L96 118 C80 124 72 138 69 158 L54 226 C51 244 48 268 42 292 L58 296 C66 270 72 246 80 226 L94 184 L106 232 C108 262 110 294 114 316 L104 398 C102 426 106 456 109 484 L104 522 L134 524 L142 478 L148 398 L160 328 L172 398 L178 478 L186 524 L216 522 L211 484 C214 456 218 426 216 398 L206 316 C210 294 212 262 214 232 L226 184 L240 226 C248 246 254 270 262 296 L278 292 C272 268 269 244 266 226 L251 158 C248 138 240 124 224 118 L176 104 Z" fill="url(#bodyGrad)" stroke="rgba(255,255,255,0.16)" stroke-width="1.5" stroke-linejoin="round" />
+
+                      <!-- Highlighted clickable SVG muscle zones -->
+                      <g class="svg-muscle" data-muscle="shoulders">
+                        <path d="M100 119 C83 126 74 140 72 162 L97 166 L108 136 Z" fill="url(#muscleGlow)" />
+                        <path d="M220 119 C237 126 246 140 248 162 L223 166 L212 136 Z" fill="url(#muscleGlow)" />
+                      </g>
+                      <g class="svg-muscle" data-muscle="chest">
+                        <path d="M112 126 L157 126 L157 178 C139 182 117 177 109 164 Z" fill="url(#muscleGlow)" />
+                        <path d="M208 126 L163 126 L163 178 C181 182 203 177 211 164 Z" fill="url(#muscleGlow)" />
+                      </g>
+                      <g class="svg-muscle" data-muscle="biceps">
+                        <path d="M72 168 L94 174 L84 224 L62 218 Z" fill="url(#muscleGlow)" />
+                        <path d="M248 168 L226 174 L236 224 L258 218 Z" fill="url(#muscleGlow)" />
+                      </g>
+                      <g class="svg-muscle" data-muscle="abs">
+                        <rect x="132" y="188" width="24" height="24" rx="5" fill="url(#muscleGlow)" />
+                        <rect x="164" y="188" width="24" height="24" rx="5" fill="url(#muscleGlow)" />
+                        <rect x="132" y="217" width="24" height="24" rx="5" fill="url(#muscleGlow)" />
+                        <rect x="164" y="217" width="24" height="24" rx="5" fill="url(#muscleGlow)" />
+                        <rect x="134" y="246" width="22" height="28" rx="6" fill="url(#muscleGlow)" />
+                        <rect x="164" y="246" width="22" height="28" rx="6" fill="url(#muscleGlow)" />
+                      </g>
+                      <g class="svg-muscle" data-muscle="quads">
+                        <path d="M118 310 C112 346 112 384 120 412 L144 412 C152 380 153 342 148 312 Z" fill="url(#muscleGlow)" />
+                        <path d="M202 310 C208 346 208 384 200 412 L176 412 C168 380 167 342 172 312 Z" fill="url(#muscleGlow)" />
+                      </g>
+                      <g class="svg-muscle" data-muscle="calves">
+                        <path d="M116 432 C108 456 110 482 118 498 L136 498 C142 478 141 452 136 432 Z" fill="url(#muscleGlow)" />
+                        <path d="M204 432 C212 456 210 482 202 498 L184 498 C178 478 179 452 184 432 Z" fill="url(#muscleGlow)" />
+                      </g>
+                      <!-- Subtle skeletal linework -->
+                      <line x1="160" y1="112" x2="160" y2="298" stroke="rgba(255,255,255,0.18)" stroke-width="1" />
+                    </svg>
+
+                    <!-- Clickable Pulsing Radar Hotspots (Front: 6) -->
+                    <button type="button" class="hotspot" data-muscle="shoulders" style="--x: 27%; --y: 25%;" aria-label="Shoulders workouts">
+                      <span class="hotspot__ring"></span>
+                      <span class="hotspot__dot"></span>
+                      <span class="hotspot__tooltip"><strong>Shoulders</strong><small>3 exercises</small></span>
+                    </button>
+                    <button type="button" class="hotspot" data-muscle="chest" style="--x: 50%; --y: 28%;" aria-label="Chest workouts">
+                      <span class="hotspot__ring"></span>
+                      <span class="hotspot__dot"></span>
+                      <span class="hotspot__tooltip"><strong>Chest</strong><small>3 exercises</small></span>
+                    </button>
+                    <button type="button" class="hotspot" data-muscle="biceps" style="--x: 75%; --y: 35%;" aria-label="Biceps workouts">
+                      <span class="hotspot__ring"></span>
+                      <span class="hotspot__dot"></span>
+                      <span class="hotspot__tooltip"><strong>Biceps</strong><small>3 exercises</small></span>
+                    </button>
+                    <button type="button" class="hotspot" data-muscle="abs" style="--x: 50%; --y: 41%;" aria-label="Abs and Core workouts">
+                      <span class="hotspot__ring"></span>
+                      <span class="hotspot__dot"></span>
+                      <span class="hotspot__tooltip"><strong>Abs &amp; Core</strong><small>3 exercises</small></span>
+                    </button>
+                    <button type="button" class="hotspot" data-muscle="quads" style="--x: 41%; --y: 64%;" aria-label="Quadriceps workouts">
+                      <span class="hotspot__ring"></span>
+                      <span class="hotspot__dot"></span>
+                      <span class="hotspot__tooltip"><strong>Quadriceps</strong><small>3 exercises</small></span>
+                    </button>
+                    <button type="button" class="hotspot" data-muscle="calves" style="--x: 61%; --y: 83%;" aria-label="Calves workouts">
+                      <span class="hotspot__ring"></span>
+                      <span class="hotspot__dot"></span>
+                      <span class="hotspot__tooltip"><strong>Calves</strong><small>3 exercises</small></span>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- BACK FACE -->
+                <div class="muscle-face muscle-face--back" aria-label="Posterior back muscle map">
+                  <span class="face-badge">POSTERIOR · BACK</span>
+                  <div class="body-canvas">
+                    <svg class="body-svg" viewBox="0 0 320 560" role="img" aria-label="Back human anatomy silhouette">
+                      <ellipse cx="160" cy="536" rx="92" ry="12" fill="none" stroke="rgba(234,179,8,0.38)" stroke-width="1.5" stroke-dasharray="6 5" />
+                      <!-- Head & Neck -->
+                      <ellipse cx="160" cy="54" rx="25" ry="31" fill="url(#bodyGrad)" stroke="rgba(255,255,255,0.16)" stroke-width="1.5" />
+                      <path d="M144 82 L144 106 L176 106 L176 82 Z" fill="url(#bodyGrad)" stroke="rgba(255,255,255,0.12)" stroke-width="1.2" />
+                      <!-- Back Silhouette -->
+                      <path d="M144 104 L96 118 C80 124 72 138 69 158 L54 226 C51 244 48 268 42 292 L58 296 C66 270 72 246 80 226 L94 184 L106 232 C108 262 110 294 114 316 L104 398 C102 426 106 456 109 484 L104 522 L134 524 L142 478 L148 398 L160 328 L172 398 L178 478 L186 524 L216 522 L211 484 C214 456 218 426 216 398 L206 316 C210 294 212 262 214 232 L226 184 L240 226 C248 246 254 270 262 296 L278 292 C272 268 269 244 266 226 L251 158 C248 138 240 124 224 118 L176 104 Z" fill="url(#bodyGrad)" stroke="rgba(255,255,255,0.16)" stroke-width="1.5" stroke-linejoin="round" />
+
+                      <!-- Highlighted clickable SVG back muscle zones -->
+                      <g class="svg-muscle" data-muscle="traps">
+                        <path d="M138 106 L182 106 L204 140 L160 176 L116 140 Z" fill="url(#muscleGlow)" />
+                      </g>
+                      <g class="svg-muscle" data-muscle="lats">
+                        <path d="M104 158 L150 184 L142 250 L110 224 Z" fill="url(#muscleGlow)" />
+                        <path d="M216 158 L170 184 L178 250 L210 224 Z" fill="url(#muscleGlow)" />
+                      </g>
+                      <g class="svg-muscle" data-muscle="triceps">
+                        <path d="M72 168 L94 174 L84 226 L62 220 Z" fill="url(#muscleGlow)" />
+                        <path d="M248 168 L226 174 L236 226 L258 220 Z" fill="url(#muscleGlow)" />
+                      </g>
+                      <g class="svg-muscle" data-muscle="lowerback">
+                        <path d="M136 228 L184 228 L178 278 L142 278 Z" fill="url(#muscleGlow)" />
+                      </g>
+                      <g class="svg-muscle" data-muscle="hamstrings">
+                        <ellipse cx="137" cy="304" rx="22" ry="26" fill="url(#muscleGlow)" />
+                        <ellipse cx="183" cy="304" rx="22" ry="26" fill="url(#muscleGlow)" />
+                        <path d="M118 334 L148 334 L145 412 L118 412 Z" fill="url(#muscleGlow)" />
+                        <path d="M172 334 L202 334 L202 412 L175 412 Z" fill="url(#muscleGlow)" />
+                      </g>
+                      <!-- Spine centerline -->
+                      <line x1="160" y1="106" x2="160" y2="288" stroke="rgba(255,255,255,0.22)" stroke-width="1.2" stroke-dasharray="4 4" />
+                    </svg>
+
+                    <!-- Clickable Pulsing Radar Hotspots (Back: 5) -->
+                    <button type="button" class="hotspot" data-muscle="traps" style="--x: 50%; --y: 23%;" aria-label="Upper back and traps workouts">
+                      <span class="hotspot__ring"></span>
+                      <span class="hotspot__dot"></span>
+                      <span class="hotspot__tooltip"><strong>Upper Back &amp; Traps</strong><small>3 exercises</small></span>
+                    </button>
+                    <button type="button" class="hotspot" data-muscle="lats" style="--x: 39%; --y: 35%;" aria-label="Lats workouts">
+                      <span class="hotspot__ring"></span>
+                      <span class="hotspot__dot"></span>
+                      <span class="hotspot__tooltip"><strong>Lats</strong><small>3 exercises</small></span>
+                    </button>
+                    <button type="button" class="hotspot" data-muscle="triceps" style="--x: 75%; --y: 35%;" aria-label="Triceps workouts">
+                      <span class="hotspot__ring"></span>
+                      <span class="hotspot__dot"></span>
+                      <span class="hotspot__tooltip"><strong>Triceps</strong><small>3 exercises</small></span>
+                    </button>
+                    <button type="button" class="hotspot" data-muscle="lowerback" style="--x: 50%; --y: 46%;" aria-label="Lower back workouts">
+                      <span class="hotspot__ring"></span>
+                      <span class="hotspot__dot"></span>
+                      <span class="hotspot__tooltip"><strong>Lower Back</strong><small>3 exercises</small></span>
+                    </button>
+                    <button type="button" class="hotspot" data-muscle="hamstrings" style="--x: 57%; --y: 62%;" aria-label="Glutes and Hamstrings workouts">
+                      <span class="hotspot__ring"></span>
+                      <span class="hotspot__dot"></span>
+                      <span class="hotspot__tooltip"><strong>Glutes &amp; Hamstrings</strong><small>3 exercises</small></span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="muscle-caption">Drag or click <strong>360° Spin</strong> to inspect Front &amp; Back muscle zones.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TRAINER HIGHLIGHTS ================= -->
+    <section class="section" id="trainers">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Coaching Team</span>
+            <h2 class="section-title">Coaches who track <span class="text-accent">every rep.</span></h2>
+          </div>
+          <p class="section-desc">
+            Hands-on floor support at The Workout Station, Sewri — from barbell technique to fat-loss circuits and beginner onboarding.
+          </p>
+        </div>
+
+        <div class="trainers-grid">
+          <article class="trainer-card reveal" style="--stagger: 0;">
+            <div class="trainer-card__portrait">
+              <div class="portrait-placeholder">
+                <span class="portrait-placeholder__initials">ST</span>
+                <small>Strength Floor</small>
+              </div>
+              <span class="trainer-card__badge">Strength Track</span>
+            </div>
+            <div class="trainer-card__body">
+              <h3>Strength &amp; Hypertrophy Lead</h3>
+              <p class="trainer-card__role">Floor Coaching · Sewri</p>
+              <p class="trainer-card__bio">Specialises in barbell biomechanics, progressive hypertrophy, and powerlifting fundamentals.</p>
+              <div class="trainer-card__tags">
+                <span>Strength</span>
+                <span>Hypertrophy</span>
+              </div>
+              <button type="button" class="btn btn--outline btn--sm btn--block js-open-trial" data-context="Strength & Hypertrophy Coaching">
+                Book Session
+              </button>
+            </div>
+          </article>
+
+          <article class="trainer-card reveal" style="--stagger: 1;">
+            <div class="trainer-card__portrait">
+              <div class="portrait-placeholder portrait-placeholder--alt">
+                <span class="portrait-placeholder__initials">FC</span>
+                <small>Cardio &amp; HIIT</small>
+              </div>
+              <span class="trainer-card__badge">Conditioning</span>
+            </div>
+            <div class="trainer-card__body">
+              <h3>Fat Loss &amp; HIIT Coach</h3>
+              <p class="trainer-card__role">Transformation &amp; Conditioning</p>
+              <p class="trainer-card__bio">Builds high-energy conditioning circuits, habit coaching, and realistic Indian nutrition guidance.</p>
+              <div class="trainer-card__tags">
+                <span>Fat Loss</span>
+                <span>HIIT</span>
+              </div>
+              <button type="button" class="btn btn--outline btn--sm btn--block js-open-trial" data-context="Fat Loss & HIIT Coaching">
+                Book Session
+              </button>
+            </div>
+          </article>
+
+          <article class="trainer-card reveal" style="--stagger: 2;">
+            <div class="trainer-card__portrait">
+              <div class="portrait-placeholder portrait-placeholder--emerald">
+                <span class="portrait-placeholder__initials">MB</span>
+                <small>Mobility Desk</small>
+              </div>
+              <span class="trainer-card__badge">Onboarding</span>
+            </div>
+            <div class="trainer-card__body">
+              <h3>Mobility &amp; Beginner Coach</h3>
+              <p class="trainer-card__role">Form &amp; Joint Longevity</p>
+              <p class="trainer-card__bio">Focuses on joint longevity, posture correction, and safe strength onboarding for beginners.</p>
+              <div class="trainer-card__tags">
+                <span>Posture</span>
+                <span>Mobility</span>
+              </div>
+              <button type="button" class="btn btn--outline btn--sm btn--block js-open-trial" data-context="Mobility & Beginner Coaching">
+                Book Session
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MEMBERSHIP PLANS & COMPARISON ================= -->
+    <section class="section section--elevated" id="plans">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <span class="eyebrow">Transparent INR Pricing</span>
+          <h2 class="section-title">Choose your <span class="text-accent">membership.</span></h2>
+          <p class="section-desc">
+            Flexible membership options in Indian Rupees (₹). Every plan includes both a Free Trial option and instant online Buy request with manual UPI / Bank / Desk verification.
+          </p>
+
+          <!-- Billing Cycle Toggle -->
+          <div class="billing-toggle" role="radiogroup" aria-label="Billing duration">
+            <span class="billing-toggle__thumb" id="billingThumb" aria-hidden="true"></span>
+            <button type="button" class="billing-btn is-active" data-cycle="monthly" role="radio" aria-checked="true">Monthly</button>
+            <button type="button" class="billing-btn" data-cycle="quarterly" role="radio" aria-checked="false">Quarterly <em>-11%</em></button>
+            <button type="button" class="billing-btn" data-cycle="annual" role="radio" aria-checked="false">Annual <em>-33%</em></button>
+          </div>
+        </div>
+
+        <!-- 3 Pricing Cards -->
+        <div class="plans-grid">
+          <!-- Starter -->
+          <article class="plan-card reveal" style="--stagger: 0;" data-plan-id="starter">
+            <div class="plan-card__head">
+              <span class="plan-card__tier">Starter</span>
+              <p class="plan-card__desc">Full access to strength, free weights, and cardio floor during staffed hours.</p>
+            </div>
+            <div class="plan-card__price">
+              <span class="plan-currency">₹</span>
+              <strong class="plan-amount" data-price-el>1,499</strong>
+              <span class="plan-period" data-period-el>/ month</span>
+            </div>
+            <p class="plan-savings" data-savings-el>Billed monthly · Cancel anytime</p>
+
+            <ul class="plan-features">
+              <li><span class="chk">✓</span> Full Gym &amp; Cardio Floor Access</li>
+              <li><span class="chk">✓</span> Free Locker &amp; Drinking Water</li>
+              <li><span class="chk">✓</span> 1 Orientation Workout Session</li>
+              <li><span class="chk">✓</span> 360° Digital Exercise Guide</li>
+              <li class="is-muted"><span class="dash">—</span> Group Conditioning Classes</li>
+              <li class="is-muted"><span class="dash">—</span> Dedicated Personal Coach</li>
+            </ul>
+
+            <div class="plan-card__actions">
+              <button type="button" class="btn btn--outline btn--block js-open-trial" data-context="Starter Plan — Free Trial">
+                Free Trial
+              </button>
+              <button type="button" class="btn btn--primary btn--block js-buy-plan" data-plan="starter">
+                Buy
+              </button>
+            </div>
+          </article>
+
+          <!-- Pro Performance (Most Popular) -->
+          <article class="plan-card plan-card--popular reveal" style="--stagger: 1;" data-plan-id="pro">
+            <div class="popular-badge">Most Popular</div>
+            <div class="plan-card__head">
+              <span class="plan-card__tier">Pro Performance</span>
+              <p class="plan-card__desc">Ideal balance of strength access, conditioning classes, and monthly progress tracking.</p>
+            </div>
+            <div class="plan-card__price">
+              <span class="plan-currency">₹</span>
+              <strong class="plan-amount" data-price-el>2,499</strong>
+              <span class="plan-period" data-period-el>/ month</span>
+            </div>
+            <p class="plan-savings" data-savings-el>Billed monthly · Save up to ₹10,989/yr</p>
+
+            <ul class="plan-features">
+              <li><span class="chk">✓</span> Unlimited Strength, Cardio &amp; Bag Zone</li>
+              <li><span class="chk">✓</span> Unlimited Group HIIT &amp; Mobility</li>
+              <li><span class="chk">✓</span> Monthly Body Composition Scan</li>
+              <li><span class="chk">✓</span> Custom Split Plan &amp; Macro Guide</li>
+              <li><span class="chk">✓</span> 2 Assisted Coach Sessions / Month</li>
+              <li><span class="chk">✓</span> Membership Freeze (Up to 15 Days)</li>
+            </ul>
+
+            <div class="plan-card__actions">
+              <button type="button" class="btn btn--outline btn--block js-open-trial" data-context="Pro Performance — Free Trial">
+                Free Trial
+              </button>
+              <button type="button" class="btn btn--primary btn--shimmer btn--block js-buy-plan" data-plan="pro">
+                Buy
+              </button>
+            </div>
+          </article>
+
+          <!-- Elite Coaching -->
+          <article class="plan-card reveal" style="--stagger: 2;" data-plan-id="elite">
+            <div class="plan-card__head">
+              <span class="plan-card__tier">Elite Coaching</span>
+              <p class="plan-card__desc">All-access membership paired with 1-on-1 personal training and weekly accountability.</p>
+            </div>
+            <div class="plan-card__price">
+              <span class="plan-currency">₹</span>
+              <strong class="plan-amount" data-price-el>4,499</strong>
+              <span class="plan-period" data-period-el>/ month</span>
+            </div>
+            <p class="plan-savings" data-savings-el>Billed monthly · Dedicated PT included</p>
+
+            <ul class="plan-features">
+              <li><span class="chk">✓</span> Everything in Pro Performance</li>
+              <li><span class="chk">✓</span> 8 Personal Training Sessions / Month</li>
+              <li><span class="chk">✓</span> Weekly Check-In &amp; Form Audits</li>
+              <li><span class="chk">✓</span> Tailored Meal &amp; Recovery Protocol</li>
+              <li><span class="chk">✓</span> Priority Peak-Hour Slot Access</li>
+              <li><span class="chk">✓</span> 2 Guest Passes Every Month</li>
+            </ul>
+
+            <div class="plan-card__actions">
+              <button type="button" class="btn btn--outline btn--block js-open-trial" data-context="Elite Coaching — Free Trial">
+                Free Trial
+              </button>
+              <button type="button" class="btn btn--primary btn--block js-buy-plan" data-plan="elite">
+                Buy
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Comparison Table -->
+        <div class="comparison-wrap reveal">
+          <div class="comparison-head">
+            <h3>Full Plan Comparison</h3>
+            <span>All prices in INR (₹) · Confirm ongoing offers at front desk</span>
+          </div>
+          <div class="table-scroll">
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th>Feature</th>
+                  <th>Starter<br /><small class="tbl-price" data-tbl-price="starter">₹1,499/mo</small></th>
+                  <th class="col-popular">Pro Performance<br /><small class="tbl-price" data-tbl-price="pro">₹2,499/mo</small></th>
+                  <th>Elite Coaching<br /><small class="tbl-price" data-tbl-price="elite">₹4,499/mo</small></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Strength, Cables &amp; Free Weights</td>
+                  <td><span class="tbl-yes">✓</span></td>
+                  <td class="col-popular"><span class="tbl-yes">✓</span></td>
+                  <td><span class="tbl-yes">✓</span></td>
+                </tr>
+                <tr>
+                  <td>Cardio Floor &amp; Heavy Bag Zone</td>
+                  <td><span class="tbl-yes">✓</span></td>
+                  <td class="col-popular"><span class="tbl-yes">✓</span></td>
+                  <td><span class="tbl-yes">✓</span></td>
+                </tr>
+                <tr>
+                  <td>Locker &amp; Purified Hydration</td>
+                  <td><span class="tbl-yes">✓</span></td>
+                  <td class="col-popular"><span class="tbl-yes">✓</span></td>
+                  <td><span class="tbl-yes">✓</span></td>
+                </tr>
+                <tr>
+                  <td>HIIT &amp; Mobility Group Sessions</td>
+                  <td><span class="tbl-no">—</span></td>
+                  <td class="col-popular"><span class="tbl-yes">Unlimited</span></td>
+                  <td><span class="tbl-yes">Unlimited</span></td>
+                </tr>
+                <tr>
+                  <td>Body Composition &amp; Tracking</td>
+                  <td>Orientation only</td>
+                  <td class="col-popular">Monthly</td>
+                  <td>Bi-weekly</td>
+                </tr>
+                <tr>
+                  <td>Personal Training Sessions</td>
+                  <td><span class="tbl-no">—</span></td>
+                  <td class="col-popular">2 / month</td>
+                  <td>8 / month</td>
+                </tr>
+                <tr>
+                  <td>Custom Diet &amp; Macro Plan</td>
+                  <td><span class="tbl-no">—</span></td>
+                  <td class="col-popular">Starter Guide</td>
+                  <td>Full Personalized</td>
+                </tr>
+                <tr>
+                  <td>Membership Freeze Option</td>
+                  <td><span class="tbl-no">—</span></td>
+                  <td class="col-popular">Up to 15 days</td>
+                  <td>Up to 30 days</td>
+                </tr>
+                <tr>
+                  <td>Guest Passes</td>
+                  <td><span class="tbl-no">—</span></td>
+                  <td class="col-popular">1 / quarter</td>
+                  <td>2 / month</td>
+                </tr>
+                <tr class="compare-actions-row">
+                  <td><strong>Get Started</strong></td>
+                  <td>
+                    <div class="tbl-btns">
+                      <button type="button" class="btn btn--outline btn--xs js-open-trial" data-context="Starter — Table Trial">Trial</button>
+                      <button type="button" class="btn btn--primary btn--xs js-buy-plan" data-plan="starter">Buy</button>
+                    </div>
+                  </td>
+                  <td class="col-popular">
+                    <div class="tbl-btns">
+                      <button type="button" class="btn btn--outline btn--xs js-open-trial" data-context="Pro — Table Trial">Trial</button>
+                      <button type="button" class="btn btn--primary btn--xs js-buy-plan" data-plan="pro">Buy</button>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="tbl-btns">
+                      <button type="button" class="btn btn--outline btn--xs js-open-trial" data-context="Elite — Table Trial">Trial</button>
+                      <button type="button" class="btn btn--primary btn--xs js-buy-plan" data-plan="elite">Buy</button>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FACILITY GALLERY & LIGHTBOX ================= -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Facility Tour</span>
+            <h2 class="section-title">Inside the <span class="text-accent">training floor.</span></h2>
+          </div>
+          <div class="gallery-filters" role="tablist" aria-label="Filter gallery photos">
+            <button type="button" class="filter-pill is-active" data-filter="all" role="tab" aria-selected="true">All Zones</button>
+            <button type="button" class="filter-pill" data-filter="strength" role="tab" aria-selected="false">Strength</button>
+            <button type="button" class="filter-pill" data-filter="cardio" role="tab" aria-selected="false">Cardio</button>
+            <button type="button" class="filter-pill" data-filter="machines" role="tab" aria-selected="false">Machines</button>
+          </div>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <figure class="gallery-item gallery-item--wide reveal" data-category="strength" data-caption="Dual-pulley Lat Pulldown, Seated Row &amp; Plate Rack" style="--stagger: 0;">
+            <img src="assets/hero-strength-cables.jpg" alt="Lat pulldown and seated row station" loading="lazy" />
+            <figcaption>
+              <span>Strength Zone</span>
+              <strong>Cable Stacks &amp; Rack Floor</strong>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="strength" data-caption="Smith Machine &amp; Wooden Deadlift Platform" style="--stagger: 1;">
+            <img src="assets/smith-deadlift-platform.jpg" alt="Smith machine and lifting platform" loading="lazy" />
+            <figcaption>
+              <span>Heavy Lifting</span>
+              <strong>Smith &amp; Deadlift Bay</strong>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="strength" data-caption="Dumbbell Rack, Adjustable Benches &amp; Preacher Station" style="--stagger: 2;">
+            <img src="assets/free-weights-zone.jpg" alt="Dumbbell rack and adjustable benches" loading="lazy" />
+            <figcaption>
+              <span>Free Weights</span>
+              <strong>Dumbbells &amp; Bench Row</strong>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="machines" data-caption="Functional Cable Crossover &amp; Plate-Loaded Machines" style="--stagger: 3;">
+            <img src="assets/functional-cable-aisle.jpg" alt="Functional cable crossover aisle" loading="lazy" />
+            <figcaption>
+              <span>Functional</span>
+              <strong>Cable Crossover Aisle</strong>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="machines" data-caption="Leg Curl, Chest Press &amp; Overhead Rig Zone" style="--stagger: 4;">
+            <img src="assets/strength-machines-floor.jpg" alt="Leg curl and chest press machines" loading="lazy" />
+            <figcaption>
+              <span>Machines</span>
+              <strong>Isolation &amp; Rig Floor</strong>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="cardio" data-caption="Heavy Punching Bag, Elliptical &amp; Conditioning Area" style="--stagger: 5;">
+            <img src="assets/cardio-boxing-bag.jpg" alt="Heavy punching bag and cardio equipment" loading="lazy" />
+            <figcaption>
+              <span>Combat Cardio</span>
+              <strong>Heavy Bag &amp; Bike Bay</strong>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item gallery-item--wide reveal" data-category="cardio" data-caption="Treadmill Lineup &amp; Manual Curved Runner" style="--stagger: 6;">
+            <img src="assets/cardio-runner-line.jpg" alt="Treadmills and manual curved runner front view" loading="lazy" />
+            <figcaption>
+              <span>Cardio Deck</span>
+              <strong>Treadmills &amp; Curved Runner</strong>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="cardio" data-caption="Wide Cardio &amp; Interval Conditioning Floor" style="--stagger: 7;">
+            <img src="assets/cardio-treadmills-wide.jpg" alt="Wide view of cardio treadmills" loading="lazy" />
+            <figcaption>
+              <span>Conditioning</span>
+              <strong>Endurance Corridor</strong>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= INSTAGRAM COMMUNITY ================= -->
+    <section class="section section--elevated" id="instagram">
+      <div class="container">
+        <div class="ig-banner reveal">
+          <div class="ig-banner__head">
+            <div>
+              <span class="eyebrow">Instagram Community</span>
+              <h2 class="section-title">Train with us on <span class="text-accent">@tws_theworkoutstation</span></h2>
+              <p class="section-desc ig-banner__copy">
+                Daily PRs, real member transformations, conditioning clips, and gym floor updates straight from Sewri, Mumbai.
+              </p>
+            </div>
+            <a
+              href="https://www.instagram.com/tws_theworkoutstation/"
+              class="btn btn--primary btn--lg btn--shimmer ig-cta-btn"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+              </svg>
+              <span>Follow @tws_theworkoutstation</span>
+            </a>
+          </div>
+
+          <div class="ig-strip" id="igStrip">
+            <figure class="ig-tile js-lightbox-trigger" data-caption="Daily PRs — Smith Machine &amp; Deadlift Platform · @tws_theworkoutstation">
+              <img src="assets/smith-deadlift-platform.jpg" alt="Smith machine and deadlift platform at The Workout Station" loading="lazy" />
+              <figcaption><span>Daily PRs</span><strong>Lift Floor</strong></figcaption>
+            </figure>
+            <figure class="ig-tile js-lightbox-trigger" data-caption="Free Weights &amp; Bench Row · @tws_theworkoutstation">
+              <img src="assets/free-weights-zone.jpg" alt="Dumbbell rack and adjustable benches at The Workout Station" loading="lazy" />
+              <figcaption><span>Hypertrophy</span><strong>Dumbbell Bay</strong></figcaption>
+            </figure>
+            <figure class="ig-tile js-lightbox-trigger" data-caption="Heavy Bag &amp; Conditioning Clips · @tws_theworkoutstation">
+              <img src="assets/cardio-boxing-bag.jpg" alt="Heavy punching bag and conditioning bay" loading="lazy" />
+              <figcaption><span>Conditioning</span><strong>Heavy Bag Zone</strong></figcaption>
+            </figure>
+            <figure class="ig-tile js-lightbox-trigger" data-caption="Gym Floor Updates — Cable Crossover &amp; Strength Aisle · @tws_theworkoutstation">
+              <img src="assets/functional-cable-aisle.jpg" alt="Functional cable crossover aisle at The Workout Station" loading="lazy" />
+              <figcaption><span>Floor Updates</span><strong>Cable Crossover</strong></figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= REVIEWS ================= -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Member Stories</span>
+            <h2 class="section-title">Rated <span class="text-accent">4.4★</span> across 84+ reviews.</h2>
+          </div>
+          <div class="google-summary">
+            <strong>4.4</strong>
+            <div>
+              <span class="stars-row" aria-label="4.4 out of 5 stars">★★★★★</span>
+              <small>4.4★ Google Rating · 84+ Reviews</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal" style="--stagger: 0;">
+            <div class="review-card__top">
+              <span class="stars-row">★★★★★</span>
+              <span class="review-badge">Google Review</span>
+            </div>
+            <p>“Clean strength floor with well-kept cables, benches, and zero clutter around peak morning hours. Coaches actually correct your form instead of ignoring you.”</p>
+            <div class="review-card__author">
+              <span class="avatar">R</span>
+              <div>
+                <strong>Rohan S.</strong>
+                <small>Sewri Member · Strength Track</small>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card reveal" style="--stagger: 1;">
+            <div class="review-card__top">
+              <span class="stars-row">★★★★★</span>
+              <span class="review-badge">Google Review</span>
+            </div>
+            <p>“Joined on the Pro quarterly plan after the free trial. The cardio deck plus heavy bag zone keeps workouts fun, and progress scans help stay accountable.”</p>
+            <div class="review-card__author">
+              <span class="avatar avatar--gold">P</span>
+              <div>
+                <strong>Priya M.</strong>
+                <small>Abhyudaya Nagar · Fat Loss &amp; HIIT</small>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card reveal" style="--stagger: 2;">
+            <div class="review-card__top">
+              <span class="stars-row">★★★★☆</span>
+              <span class="review-badge">Google Review</span>
+            </div>
+            <p>“Great plate-loaded equipment and deadlift platform for serious lifters. Easy WhatsApp support when pausing or renewing membership.”</p>
+            <div class="review-card__author">
+              <span class="avatar avatar--emerald">A</span>
+              <div>
+                <strong>Arjun K.</strong>
+                <small>Sewri Member · Elite Coaching</small>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= LOCATION, MAP & 30-SECOND FREE TRIAL ================= -->
+    <section class="section section--elevated" id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Sewri, Mumbai</span>
+            <h2 class="section-title">Find the gym &amp; <span class="text-accent">claim your free trial.</span></h2>
+          </div>
+          <p class="section-desc">
+            Walk in below Abuzz Hostel near Celestia Spaces, or lock in your complimentary 1-day trial pass in under 30 seconds.
+          </p>
+        </div>
+
+        <div class="location-trial-grid reveal">
+          <!-- LEFT COLUMN: Sewri Map Card + Address Card -->
+          <div class="location-col">
+            <div class="map-card">
+              <div class="map-card__grid" aria-hidden="true"></div>
+              <div class="map-card__roads" aria-hidden="true">
+                <svg viewBox="0 0 600 260" preserveAspectRatio="none">
+                  <path d="M0 190 Q180 155 340 165 T600 120" stroke="rgba(255,255,255,0.14)" stroke-width="10" fill="none"/>
+                  <path d="M120 0 Q150 110 210 260" stroke="rgba(255,255,255,0.11)" stroke-width="6" fill="none"/>
+                  <path d="M380 0 Q355 120 390 260" stroke="rgba(255,255,255,0.09)" stroke-width="5" fill="none"/>
+                  <path d="M0 82 Q240 65 600 95" stroke="rgba(234,179,8,0.22)" stroke-width="2" stroke-dasharray="6 6" fill="none"/>
+                </svg>
+              </div>
+              <span class="map-landmark map-landmark--1">Celestia Spaces</span>
+              <span class="map-landmark map-landmark--2">Abhyudaya Nagar</span>
+              <span class="map-landmark map-landmark--3">Sewri Station</span>
+
+              <div class="map-pin">
+                <span class="map-pin__ring"></span>
+                <span class="map-pin__dot">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7Zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5Z"/>
+                  </svg>
+                </span>
+                <span class="map-pin__label">The Workout Station · Sewri</span>
+              </div>
+
+              <div class="map-card__bar">
+                <div>
+                  <strong>Below Abuzz Hostel · Ground Floor</strong>
+                  <small>Near Celestia Spaces, Sewri, Mumbai 400015</small>
+                </div>
+                <a
+                  href="https://www.google.com/maps/search/?api=1&amp;query=The+Workout+Station+Gym+Near+Celestia+Spaces+Below+Abuzz+Hostel+Abhyudaya+Nagar+Sewri+Mumbai+400015"
+                  class="btn btn--primary btn--xs"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Open in Maps
+                </a>
+              </div>
+            </div>
+
+            <div class="address-card">
+              <div class="contact-row">
+                <span class="contact-row__label">Full Address</span>
+                <strong data-config="address">The Workout Station Gym, Ground Floor, West, Near Celestia Spaces, Below Abuzz Hostel, Jamnadas Prabhudas Chawl, Abhyudaya Nagar, Sewri, Mumbai, Maharashtra 400015</strong>
+              </div>
+
+              <div class="address-meta-grid">
+                <div class="contact-row">
+                  <span class="contact-row__label">Phone / WhatsApp</span>
+                  <a href="tel:+919004013123" data-config-href="tel" data-config="phone">09004013123 (+91 9004013123)</a>
+                </div>
+                <div class="contact-row">
+                  <span class="contact-row__label">Instagram</span>
+                  <a href="https://www.instagram.com/tws_theworkoutstation/" target="_blank" rel="noopener noreferrer" data-config="instagram">@tws_theworkoutstation</a>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <span class="contact-row__label">Opening Hours</span>
+                <span data-config="hoursFull">Mon – Sat: 6:00 AM – 10:30 PM | Sun: 7:00 AM – 2:00 PM</span>
+              </div>
+
+              <div class="address-actions">
+                <a href="tel:+919004013123" class="btn btn--outline btn--sm">
+                  Call 09004013123
+                </a>
+                <a href="https://wa.me/919004013123" class="btn btn--whatsapp btn--sm js-wa-link" target="_blank" rel="noopener noreferrer">
+                  WhatsApp Chat
+                </a>
+                <a
+                  href="https://www.google.com/maps/dir/?api=1&amp;destination=The+Workout+Station+Gym+Near+Celestia+Spaces+Below+Abuzz+Hostel+Abhyudaya+Nagar+Sewri+Mumbai+400015"
+                  class="btn btn--primary btn--sm"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Directions
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT COLUMN: 30-Second Inline Free Trial Form -->
+          <div class="inline-trial-card">
+            <div class="inline-trial-card__head">
+              <span class="eyebrow">30-Second Pass</span>
+              <h3>Claim Your Free Trial</h3>
+              <p>Try our strength floor, cardio deck, and get a quick goal walkthrough with zero obligation.</p>
+            </div>
+
+            <form id="inlineTrialForm" class="inline-trial-form" novalidate>
+              <div class="field">
+                <label for="inlineTrialName">Full Name *</label>
+                <input id="inlineTrialName" type="text" placeholder="Enter your full name" required />
+                <span class="field-error" id="errInlineName"></span>
+              </div>
+
+              <div class="field">
+                <label for="inlineTrialPhone">Mobile / WhatsApp Number *</label>
+                <input id="inlineTrialPhone" type="tel" placeholder="e.g., 9876543210" required />
+                <span class="field-error" id="errInlinePhone"></span>
+              </div>
+
+              <div class="form-grid">
+                <div class="field">
+                  <label for="inlineTrialGoal">Primary Fitness Goal</label>
+                  <select id="inlineTrialGoal">
+                    <option value="Strength & Muscle Gain">Strength &amp; Muscle Gain</option>
+                    <option value="Fat Loss & Conditioning">Fat Loss &amp; Conditioning</option>
+                    <option value="General Fitness & Mobility">General Fitness &amp; Mobility</option>
+                    <option value="Personal Training">Personal Training</option>
+                  </select>
+                </div>
+
+                <div class="field">
+                  <label for="inlineTrialSlot">Preferred Visit Slot</label>
+                  <select id="inlineTrialSlot">
+                    <option value="Morning (6 AM – 10 AM)">Morning (6 AM – 10 AM)</option>
+                    <option value="Mid-Day (11 AM – 4 PM)">Mid-Day (11 AM – 4 PM)</option>
+                    <option value="Evening (5 PM – 10 PM)">Evening (5 PM – 10 PM)</option>
+                  </select>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn--primary btn--lg btn--block btn--shimmer">
+                Claim Free Trial Pass
+              </button>
+
+              <p class="direct-wa-note">
+                Prefer instant chat? Message us directly on
+                <a href="https://wa.me/919004013123?text=Hi%20The%20Workout%20Station%2C%20I%27d%20like%20to%20claim%20my%20free%20trial%20pass." target="_blank" rel="noopener noreferrer">WhatsApp (09004013123)</a>.
+              </p>
+            </form>
+
+            <div class="inline-trial-confirm" id="inlineTrialConfirm" hidden>
+              <div class="confirm-check" aria-hidden="true">
+                <svg viewBox="0 0 64 64" width="58" height="58" fill="none">
+                  <circle class="confirm-check__circle" cx="32" cy="32" r="28" stroke="#10b981" stroke-width="3.5" />
+                  <path class="confirm-check__tick" d="M20 33l8 8 16-18" stroke="#10b981" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <h4>Free Trial Pass Reserved!</h4>
+              <p id="inlineTrialConfirmText">Our Sewri team will call or WhatsApp you shortly to confirm your visit slot.</p>
+              <div class="confirm-actions">
+                <a href="https://wa.me/919004013123" id="inlineTrialWaBtn" class="btn btn--whatsapp" target="_blank" rel="noopener noreferrer">
+                  Send Pass on WhatsApp
+                </a>
+                <button type="button" class="btn btn--outline btn--sm" id="inlineTrialResetBtn">Book Another</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand__text">
+          <strong data-config="brandName">The Workout Station</strong>
+          <small data-config="brandTagline">FITNESS CENTER · SEWRI</small>
+        </span>
+        <p>Ground Floor, West, Near Celestia Spaces, Below Abuzz Hostel, Abhyudaya Nagar, Sewri, Mumbai 400015 · Call/WhatsApp: <a href="tel:+919004013123">09004013123</a></p>
+      </div>
+      <div class="footer-links">
+        <a href="#programs">Programs</a>
+        <a href="#muscle-map">360° Map</a>
+        <a href="#plans">Pricing</a>
+        <a href="#gallery">Facility</a>
+        <a href="#instagram">Instagram</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Free Trial</a>
+      </div>
+      <p class="footer-copy">© <span id="currentYear">2026</span> <span data-config="brandName">The Workout Station</span>, Sewri, Mumbai.</p>
+    </div>
+  </footer>
+
+  <!-- ================= SLIDE-IN WORKOUT DRAWER ================= -->
+  <div class="drawer-backdrop" id="workoutBackdrop" hidden></div>
+  <aside class="workout-drawer" id="workoutDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true">
+    <div class="workout-drawer__header">
+      <div>
+        <span class="eyebrow" id="drawerSideBadge">Anterior · Front</span>
+        <h2 id="drawerTitle">Chest Workout</h2>
+        <p id="drawerSubtitle">Build balanced upper-body pressing strength and size.</p>
+      </div>
+      <button type="button" class="icon-btn" id="drawerClose" aria-label="Close workout drawer">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 6 6 18M6 6l12 12" stroke-linecap="round" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Circular SVG Rest Timer -->
+    <div class="rest-timer" id="restTimer">
+      <div class="rest-timer__ring-wrap" aria-live="polite">
+        <svg class="rest-timer__svg" viewBox="0 0 88 88" width="76" height="76">
+          <circle class="rest-timer__track" cx="44" cy="44" r="37" />
+          <circle class="rest-timer__progress" id="timerProgress" cx="44" cy="44" r="37" />
+        </svg>
+        <span class="rest-timer__time" id="timerDisplay">01:00</span>
+      </div>
+      <div class="rest-timer__controls">
+        <div class="timer-head">
+          <strong>Rest Timer</strong>
+          <span id="timerStatus">Ready</span>
+        </div>
+        <div class="timer-presets" role="group" aria-label="Rest timer presets">
+          <button type="button" class="timer-chip" data-seconds="30">30s</button>
+          <button type="button" class="timer-chip" data-seconds="45">45s</button>
+          <button type="button" class="timer-chip is-active" data-seconds="60">60s</button>
+          <button type="button" class="timer-chip" data-seconds="90">90s</button>
+        </div>
+        <div class="timer-actions">
+          <button type="button" class="btn btn--primary btn--xs" id="timerToggleBtn">Start</button>
+          <button type="button" class="btn btn--outline btn--xs" id="timerResetBtn">Reset</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Animated Exercise Cards populated by script.js -->
+    <div class="workout-drawer__body" id="workoutExercises"></div>
+
+    <div class="workout-drawer__footer">
+      <button type="button" class="btn btn--primary btn--block js-open-trial" id="drawerTrialBtn" data-context="Workout Drawer">
+        Train This Split With a Coach (Free Trial)
+      </button>
+    </div>
+  </aside>
+
+  <!-- ================= SPLIT-SCREEN PACKAGE BUY MODAL ================= -->
+  <div class="modal-backdrop" id="buyModalBackdrop" hidden>
+    <div class="modal modal--checkout" id="buyModal" role="dialog" aria-modal="true" aria-labelledby="buyModalTitle">
+      <div class="modal__top">
+        <div>
+          <span class="eyebrow">Membership Purchase Request</span>
+          <h2 id="buyModalTitle">Complete Your Order</h2>
+        </div>
+        <div class="modal-plan-summary">
+          <select id="buyPlanSelect" aria-label="Select membership plan" class="inline-select">
+            <option value="starter">Starter</option>
+            <option value="pro" selected>Pro Performance</option>
+            <option value="elite">Elite Coaching</option>
+          </select>
+          <select id="buyCycleSelect" aria-label="Select billing cycle" class="inline-select">
+            <option value="monthly">Monthly</option>
+            <option value="quarterly">Quarterly</option>
+            <option value="annual">Annual</option>
+          </select>
+          <strong class="modal-price-pill" id="buyPricePill">₹2,499</strong>
+        </div>
+        <button type="button" class="icon-btn js-close-buy" aria-label="Close purchase modal">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 6 6 18M6 6l12 12" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Checkout Form View -->
+      <form id="buyForm" class="checkout-split" novalidate>
+        <!-- LEFT COLUMN: Member Details + Screenshot Upload -->
+        <div class="checkout-col checkout-col--left">
+          <h3 class="checkout-col__title">1. Member Details</h3>
+
+          <div class="form-grid">
+            <div class="field field--full">
+              <label for="buyName">Full Name *</label>
+              <input id="buyName" name="fullName" type="text" placeholder="e.g., Rahul Verma" required />
+              <span class="field-error" id="errBuyName"></span>
+            </div>
+
+            <div class="field">
+              <label for="buyPhone">Phone / WhatsApp *</label>
+              <input id="buyPhone" name="phone" type="tel" placeholder="+91 98765 43210" required />
+              <span class="field-error" id="errBuyPhone"></span>
+            </div>
+
+            <div class="field">
+              <label for="buyEmail">Email *</label>
+              <input id="buyEmail" name="email" type="email" placeholder="you@example.com" required />
+              <span class="field-error" id="errBuyEmail"></span>
+            </div>
+
+            <div class="field field--full">
+              <label for="buyStartDate">Preferred Start Date *</label>
+              <input id="buyStartDate" name="startDate" type="date" required />
+              <span class="field-error" id="errBuyDate"></span>
+            </div>
+
+            <div class="field field--full">
+              <label for="buyNotes">Notes <span class="label-opt">(Optional)</span></label>
+              <textarea id="buyNotes" name="notes" rows="2" placeholder="Preferred batch time, goals, injuries, or questions..."></textarea>
+            </div>
+          </div>
+
+          <!-- Payment Confirmation Screenshot Upload -->
+          <div class="upload-section">
+            <label class="upload-label" for="paymentScreenshot">
+              Payment Confirmation Screenshot
+              <span class="label-opt" id="screenshotReqTag">(Recommended / required for UPI &amp; Bank)</span>
+            </label>
+
+            <div class="upload-dropzone" id="uploadDropzone">
+              <input
+                type="file"
+                id="paymentScreenshot"
+                accept="image/png,image/jpeg,image/webp"
+                class="upload-input"
+              />
+              <div class="upload-prompt" id="uploadPrompt">
+                <span class="upload-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M12 16V4m0 0-4 4m4-4 4 4" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M4 16v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <div>
+                  <strong>Click to upload</strong> or drag &amp; drop
+                  <small>PNG, JPG or WEBP · Max 5 MB</small>
+                </div>
+              </div>
+
+              <div class="upload-preview" id="uploadPreview" hidden>
+                <img id="previewImg" alt="Payment screenshot preview" />
+                <div class="upload-preview__meta">
+                  <strong id="previewName">receipt.png</strong>
+                  <small id="previewSize">0 KB</small>
+                  <button type="button" class="btn-remove-file" id="removeScreenshotBtn">Remove image</button>
+                </div>
+              </div>
+            </div>
+            <span class="field-error" id="errScreenshot"></span>
+          </div>
+        </div>
+
+        <!-- RIGHT COLUMN: Payment Mode Selector + QR / UPI / Bank -->
+        <div class="checkout-col checkout-col--right">
+          <h3 class="checkout-col__title">2. Payment Mode</h3>
+
+          <div class="pay-modes" role="tablist" aria-label="Payment method">
+            <button type="button" class="pay-mode-btn is-active" data-pay-mode="upi" role="tab" aria-selected="true">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zm4 4h3v3h-3zm0-4h3m-7 7h3"/></svg>
+              <span>UPI / QR</span>
+            </button>
+            <button type="button" class="pay-mode-btn" data-pay-mode="bank" role="tab" aria-selected="false">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10h18M5 10v8m4-8v8m6-8v8m4-8v8M3 20h18M12 3 2 8h20L12 3Z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>Bank Transfer</span>
+            </button>
+            <button type="button" class="pay-mode-btn" data-pay-mode="desk" role="tab" aria-selected="false">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>
+              <span>Card / Cash at Desk</span>
+            </button>
+          </div>
+
+          <!-- UPI / QR Panel -->
+          <div class="pay-panel is-active" data-pay-panel="upi">
+            <div class="qr-card">
+              <div class="qr-box" aria-label="Placeholder UPI QR code">
+                <!-- Clean vector placeholder QR matrix (swap with real QR image via <img>) -->
+                <svg viewBox="0 0 120 120" width="136" height="136" role="img" aria-label="Sample UPI QR code">
+                  <rect width="120" height="120" rx="8" fill="#ffffff" />
+                  <!-- Finder patterns -->
+                  <rect x="8" y="8" width="30" height="30" rx="3" fill="#0a0a0c" />
+                  <rect x="13" y="13" width="20" height="20" rx="2" fill="#fff" />
+                  <rect x="17" y="17" width="12" height="12" rx="1" fill="#0a0a0c" />
+
+                  <rect x="82" y="8" width="30" height="30" rx="3" fill="#0a0a0c" />
+                  <rect x="87" y="13" width="20" height="20" rx="2" fill="#fff" />
+                  <rect x="91" y="17" width="12" height="12" rx="1" fill="#0a0a0c" />
+
+                  <rect x="8" y="82" width="30" height="30" rx="3" fill="#0a0a0c" />
+                  <rect x="13" y="87" width="20" height="20" rx="2" fill="#fff" />
+                  <rect x="17" y="91" width="12" height="12" rx="1" fill="#0a0a0c" />
+
+                  <!-- Data modules (deterministic placeholder pattern) -->
+                  <g fill="#0a0a0c">
+                    <rect x="44" y="10" width="6" height="6" /><rect x="56" y="10" width="6" height="6" /><rect x="68" y="10" width="6" height="6" />
+                    <rect x="44" y="22" width="6" height="6" /><rect x="62" y="22" width="6" height="6" />
+                    <rect x="50" y="34" width="6" height="6" /><rect x="68" y="34" width="6" height="6" />
+                    <rect x="10" y="44" width="6" height="6" /><rect x="22" y="44" width="6" height="6" /><rect x="34" y="44" width="6" height="6" />
+                    <rect x="16" y="56" width="6" height="6" /><rect x="28" y="56" width="6" height="6" />
+                    <rect x="10" y="68" width="6" height="6" /><rect x="22" y="68" width="6" height="6" /><rect x="34" y="68" width="6" height="6" />
+                    <rect x="46" y="46" width="28" height="28" rx="4" fill="#eab308" />
+                    <rect x="52" y="52" width="16" height="16" rx="2" fill="#fff" />
+                    <text x="60" y="64" text-anchor="middle" font-family="Barlow Condensed, sans-serif" font-weight="800" font-size="11" fill="#0a0a0c">UPI</text>
+                    <rect x="82" y="46" width="6" height="6" /><rect x="94" y="46" width="6" height="6" /><rect x="106" y="46" width="6" height="6" />
+                    <rect x="88" y="58" width="6" height="6" /><rect x="100" y="58" width="6" height="6" />
+                    <rect x="82" y="70" width="6" height="6" /><rect x="94" y="70" width="6" height="6" /><rect x="106" y="70" width="6" height="6" />
+                    <rect x="46" y="84" width="6" height="6" /><rect x="58" y="84" width="6" height="6" /><rect x="70" y="84" width="6" height="6" /><rect x="88" y="84" width="6" height="6" /><rect x="100" y="84" width="6" height="6" />
+                    <rect x="52" y="96" width="6" height="6" /><rect x="64" y="96" width="6" height="6" /><rect x="82" y="96" width="6" height="6" /><rect x="106" y="96" width="6" height="6" />
+                    <rect x="46" y="106" width="6" height="6" /><rect x="68" y="106" width="6" height="6" /><rect x="94" y="106" width="6" height="6" /><rect x="106" y="106" width="6" height="6" />
+                  </g>
+                </svg>
+              </div>
+              <div class="qr-info">
+                <span class="qr-label">Scan &amp; Pay (Verify UPI ID before live use)</span>
+                <div class="qr-amount">
+                  <span>Payable Amount</span>
+                  <strong id="upiAmountDisplay">₹2,499</strong>
+                </div>
+                <div class="copy-box">
+                  <code id="upiIdDisplay" data-config="upiId">theworkoutstation@upi</code>
+                  <button type="button" class="btn-copy" data-copy-target="upiIdDisplay">Copy</button>
+                </div>
+                <p class="qr-note">Placeholder UPI ID until owner confirms exact handle. Supports GPay, PhonePe, Paytm &amp; BHIM.</p>
+              </div>
+            </div>
+            <ol class="pay-steps">
+              <li>Scan the QR or copy the UPI ID and transfer <strong class="js-amount-inline">₹2,499</strong>.</li>
+              <li>Save the payment confirmation screenshot with the UTR / reference number visible.</li>
+              <li>Upload the screenshot on the left and submit your request.</li>
+            </ol>
+          </div>
+
+          <!-- Bank Transfer Panel -->
+          <div class="pay-panel" data-pay-panel="bank">
+            <div class="bank-card">
+              <div class="bank-row">
+                <span>Account Name</span>
+                <strong data-config="bankAccountName">The Workout Station</strong>
+              </div>
+              <div class="bank-row">
+                <span>Account Number</span>
+                <div class="copy-inline">
+                  <code id="bankAccDisplay" data-config="bankAccountNo">Confirm on 09004013123</code>
+                  <button type="button" class="btn-copy" data-copy-target="bankAccDisplay">Copy</button>
+                </div>
+              </div>
+              <div class="bank-row">
+                <span>IFSC Code</span>
+                <div class="copy-inline">
+                  <code id="bankIfscDisplay" data-config="bankIfsc">Confirm at desk</code>
+                  <button type="button" class="btn-copy" data-copy-target="bankIfscDisplay">Copy</button>
+                </div>
+              </div>
+              <div class="bank-row">
+                <span>Bank &amp; Branch</span>
+                <strong data-config="bankBranch">Sewri, Mumbai Branch</strong>
+              </div>
+              <div class="bank-row">
+                <span>Amount to Transfer</span>
+                <strong class="text-accent js-amount-inline">₹2,499</strong>
+              </div>
+            </div>
+            <ol class="pay-steps">
+              <li>Confirm live bank details via call/WhatsApp on <strong>09004013123</strong> before sending NEFT, IMPS, or RTGS.</li>
+              <li>Upload the transfer receipt screenshot on the left before submitting.</li>
+            </ol>
+          </div>
+
+          <!-- Card / Cash at Desk Panel -->
+          <div class="pay-panel" data-pay-panel="desk">
+            <div class="desk-card">
+              <h4>Pay at Front Desk</h4>
+              <p>Reserve your selected <strong id="deskPlanName">Pro Performance</strong> rate of <strong class="js-amount-inline">₹2,499</strong> now and complete payment by card, cash, or UPI scanner when you visit the gym.</p>
+              <div class="desk-meta">
+                <span>📍 <span data-config="addressShort">Near Celestia Spaces, Below Abuzz Hostel, Sewri, Mumbai 400015</span></span>
+                <span>🕒 <span data-config="hoursShort">Mon–Sat: 6:00 AM – 10:30 PM</span></span>
+              </div>
+            </div>
+            <p class="desk-note">Screenshot upload is optional for Desk payments. Our team will confirm your visit slot via call or WhatsApp.</p>
+          </div>
+
+          <div class="checkout-submit-area">
+            <p class="manual-disclaimer">
+              Manual verification only — no real online payment gateway is charged on this website.
+            </p>
+            <button type="submit" class="btn btn--primary btn--lg btn--block btn--shimmer">
+              Submit Purchase Request (<span class="js-amount-inline">₹2,499</span>)
+            </button>
+          </div>
+        </div>
+      </form>
+
+      <!-- Confirmation Popup View (Inside Modal) -->
+      <div class="checkout-confirm" id="buyConfirmView" hidden>
+        <div class="confirm-check" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="68" height="68" fill="none">
+            <circle class="confirm-check__circle" cx="32" cy="32" r="28" stroke="#10b981" stroke-width="3.5" />
+            <path class="confirm-check__tick" d="M20 33l8 8 16-18" stroke="#10b981" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </div>
+        <h3>Request Submitted Successfully!</h3>
+        <p class="confirm-lead">
+          Thank you, <strong id="confirmName">Member</strong>. After payment confirmation and verification, our gym team will notify and contact you by <strong>phone call or WhatsApp</strong> to activate your membership.
+        </p>
+
+        <div class="confirm-summary">
+          <div><span>Reference ID</span><code id="confirmRef">GYM-0000</code></div>
+          <div><span>Selected Plan</span><strong id="confirmPlan">Pro Performance (Monthly)</strong></div>
+          <div><span>Amount</span><strong id="confirmAmount">₹2,499</strong></div>
+          <div><span>Payment Mode</span><strong id="confirmMode">UPI / QR</strong></div>
+          <div><span>Start Date</span><strong id="confirmDate">—</strong></div>
+          <div><span>Screenshot</span><strong id="confirmScreenshot">Attached</strong></div>
+        </div>
+
+        <div class="confirm-actions">
+          <a href="https://wa.me/919004013123" id="confirmWhatsAppBtn" class="btn btn--whatsapp btn--lg" target="_blank" rel="noopener noreferrer">
+            Send Summary on WhatsApp
+          </a>
+          <button type="button" class="btn btn--outline btn--lg js-close-buy">Done</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= BOOK FREE TRIAL MODAL ================= -->
+  <div class="modal-backdrop" id="trialModalBackdrop" hidden>
+    <div class="modal modal--trial" id="trialModal" role="dialog" aria-modal="true" aria-labelledby="trialModalTitle">
+      <div class="modal__top">
+        <div>
+          <span class="eyebrow">Complimentary Pass</span>
+          <h2 id="trialModalTitle">Book Your Free Trial</h2>
+        </div>
+        <button type="button" class="icon-btn js-close-trial" aria-label="Close trial modal">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 6 6 18M6 6l12 12" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+
+      <form id="trialForm" class="trial-form" novalidate>
+        <p class="trial-context" id="trialContextBadge">1-day floor pass + coach walkthrough</p>
+        <div class="form-grid">
+          <div class="field field--full">
+            <label for="trialName">Full Name *</label>
+            <input id="trialName" type="text" placeholder="Your full name" required />
+            <span class="field-error" id="errTrialName"></span>
+          </div>
+          <div class="field">
+            <label for="trialPhone">Phone / WhatsApp *</label>
+            <input id="trialPhone" type="tel" placeholder="+91 98765 43210" required />
+            <span class="field-error" id="errTrialPhone"></span>
+          </div>
+          <div class="field">
+            <label for="trialSlot">Preferred Batch</label>
+            <select id="trialSlot">
+              <option value="Morning (6 AM – 10 AM)">Morning (6 AM – 10 AM)</option>
+              <option value="Mid-Day (11 AM – 4 PM)">Mid-Day (11 AM – 4 PM)</option>
+              <option value="Evening (5 PM – 10 PM)">Evening (5 PM – 10 PM)</option>
+            </select>
+          </div>
+          <div class="field field--full">
+            <label for="trialGoal">Primary Goal</label>
+            <select id="trialGoal">
+              <option value="Strength & Muscle Gain">Strength &amp; Muscle Gain</option>
+              <option value="Fat Loss & Conditioning">Fat Loss &amp; Conditioning</option>
+              <option value="General Fitness & Mobility">General Fitness &amp; Mobility</option>
+              <option value="Personal Coaching">Personal Coaching</option>
+            </select>
+          </div>
+        </div>
+        <button type="submit" class="btn btn--primary btn--lg btn--block btn--shimmer">Confirm Free Trial</button>
+      </form>
+
+      <div class="trial-confirm" id="trialConfirmView" hidden>
+        <div class="confirm-check" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="60" height="60" fill="none">
+            <circle class="confirm-check__circle" cx="32" cy="32" r="28" stroke="#10b981" stroke-width="3.5" />
+            <path class="confirm-check__tick" d="M20 33l8 8 16-18" stroke="#10b981" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </div>
+        <h3>Free Trial Reserved!</h3>
+        <p id="trialConfirmText">Our team will call or WhatsApp you shortly to confirm your slot.</p>
+        <div class="confirm-actions">
+          <a href="https://wa.me/919004013123" id="trialWhatsAppBtn" class="btn btn--whatsapp" target="_blank" rel="noopener noreferrer">Send on WhatsApp</a>
+          <button type="button" class="btn btn--outline js-close-trial">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= GALLERY LIGHTBOX ================= -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Facility photo viewer" hidden>
+    <button type="button" class="icon-btn lightbox__close" id="lightboxClose" aria-label="Close photo viewer">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12" stroke-linecap="round"/></svg>
+    </button>
+    <button type="button" class="icon-btn lightbox__nav lightbox__prev" id="lightboxPrev" aria-label="Previous photo">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <figure class="lightbox__figure">
+      <img id="lightboxImg" src="" alt="" />
+      <figcaption>
+        <span id="lightboxCounter">1 / 8</span>
+        <strong id="lightboxCaption">Photo caption</strong>
+      </figcaption>
+    </figure>
+    <button type="button" class="icon-btn lightbox__nav lightbox__next" id="lightboxNext" aria-label="Next photo">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+  </div>
+
+  <!-- ================= FLOATING AI & WHATSAPP CHAT WIDGET ================= -->
+  <div class="chat-widget" id="chatWidget">
+    <div class="chat-window" id="chatWindow" role="dialog" aria-label="Gym assistant chat" aria-hidden="true">
+      <div class="chat-window__head">
+        <div class="chat-agent">
+          <span class="chat-agent__avatar">AI</span>
+          <div>
+            <strong><span data-config="brandName">The Workout Station</span> Concierge</strong>
+            <small><i class="online-dot"></i> Instant replies · Human desk on WhatsApp</small>
+          </div>
+        </div>
+        <button type="button" class="icon-btn icon-btn--sm" id="chatClose" aria-label="Close chat">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+
+      <div class="chat-messages" id="chatMessages"></div>
+
+      <div class="chat-quick" id="chatQuickReplies">
+        <button type="button" class="quick-chip" data-q="plans">Membership Plans</button>
+        <button type="button" class="quick-chip" data-q="trial">Book Free Trial</button>
+        <button type="button" class="quick-chip" data-q="timings">Hours &amp; Location</button>
+        <button type="button" class="quick-chip" data-q="upi">UPI / Buy Flow</button>
+      </div>
+
+      <form class="chat-input-row" id="chatForm">
+        <input type="text" id="chatInput" placeholder="Ask about plans, timings, workouts..." autocomplete="off" />
+        <button type="submit" class="chat-send" aria-label="Send message">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="m22 2-7 20-4-9-9-4 20-7Z" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+      </form>
+
+      <a href="https://wa.me/919004013123" class="chat-wa-bar js-wa-link" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.46 15.04L2 22l5.12-1.54A9.92 9.92 0 1 0 12.04 2Zm5.8 14.08c-.24.68-1.42 1.32-1.95 1.37-.5.05-1.1.24-3.7-.78-3.1-1.22-5.08-4.4-5.23-4.6-.15-.2-1.25-1.66-1.25-3.16s.78-2.24 1.06-2.55c.28-.3.6-.38.8-.38h.58c.19 0 .44-.07.68.52.25.6.85 2.08.92 2.23.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.3.32-.13.62.18.3.78 1.28 1.68 2.07 1.15 1.02 2.12 1.34 2.42 1.49.3.15.48.13.66-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.68-.15.28.1 1.75.83 2.05.98.3.15.5.22.58.35.08.12.08.72-.16 1.4Z"/></svg>
+        <span>Continue on WhatsApp</span>
+      </a>
+    </div>
+
+    <button type="button" class="chat-fab" id="chatFab" aria-label="Open gym chat assistant" aria-expanded="false">
+      <span class="chat-fab__ring" aria-hidden="true"></span>
+      <span class="chat-fab__ring chat-fab__ring--2" aria-hidden="true"></span>
+      <svg class="chat-fab__icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" stroke-linejoin="round" />
+      </svg>
+    </button>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
